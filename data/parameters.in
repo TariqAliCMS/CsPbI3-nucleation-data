@@ -1,0 +1,8 @@
+gamma        = 0.014
+dg_chem      = 4.70e7
+kB           = 1.380649e-23
+crit         = 80
+T_high       = 300
+T_low        = 300
+E_P3HT       = 0.55
+E_CuSCN      = 28.6

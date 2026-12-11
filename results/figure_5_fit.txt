@@ -1,0 +1,9 @@
+eps_c_kin(E,t) = eps_inf + (eps_0 - eps_inf) / (1 + (E^alpha t / S_0)^n)
+E in GPa, t in nm, eps in %; 15 model caps
+eps_0         0.82318 +/- 0.00469
+eps_inf      0.017049 +/- 0.02
+S_0             850.1 +/- 74
+n              1.0054 +/- 0.0441
+alpha         0.96308 +/- 0.0194
+RMSE     0.00649
+max|res| 0.01196
