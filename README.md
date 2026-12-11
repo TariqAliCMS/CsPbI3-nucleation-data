@@ -56,6 +56,49 @@ This rewrites `results/` and `figures/` in about 15 seconds. Every number comes 
 | S7 | `figure_S6_S7.py` | Δg_el vs t_cap/R for thick CuSCN caps |
 | S8 | `figure_S8.py` | chemical free-energy difference from DSC |
 
+## Figures
+
+### Main text
+
+**Figure 1.** Origin of the clamping strain and the elastic cost of δ-phase nucleation.
+<p align="center"><img src="figures/Figure_1.png" width="100%"></p>
+
+**Figure 2.** (a) Elastic formation energy ΔE_el versus nucleus volume at 1 % clamping strain.
+(b) CNT barrier versus clamping strain, with the kinetic thresholds and their sensitivity ranges.
+<p align="center"><img src="figures/Figure_2a.png" width="45%"> <img src="figures/Figure_2b.png" width="52%"></p>
+
+**Figure 3.** (a) Elastic energy density Δg_el versus clamping strain and the zero-net-driving-force
+limits. (b) CNT barrier on a linear scale and the kinetic thresholds.
+<p align="center"><img src="figures/Figure_3a.png" width="48%"> <img src="figures/Figure_3b.png" width="48%"></p>
+
+**Figure 4.** Critical clamping strain versus areal stiffness S = E_cap × t_cap for P3HT and CuSCN caps.
+<p align="center"><img src="figures/Figure_4.png" width="70%"></p>
+
+**Figure 5.** Kinetic threshold over the cap modulus–thickness plane, from the saturating fit to
+the 15 model overlayers.
+<p align="center"><img src="figures/Figure_5.png" width="70%"></p>
+
+### Supplementary Material
+
+**Figure S1.** Critical nucleus radius R*(ε): (a) interior and near-surface; (b) interior with the
+minimum-size criterion.
+<p align="center"><img src="figures/Figure_S1a.png" width="48%"> <img src="figures/Figure_S1b.png" width="48%"></p>
+
+**Figure S2.** Δg_el versus clamping strain for P3HT and CuSCN caps.
+**Figure S3.** Nucleation barrier on an absolute energy scale (eV).
+<p align="center"><img src="figures/Figure_S2.png" width="48%"> <img src="figures/Figure_S3.png" width="48%"></p>
+
+**Figure S4.** Parity plot, real configurations.
+**Figure S5.** Parity plot, model-overlayer grid.
+<p align="center"><img src="figures/Figure_S4.png" width="48%"> <img src="figures/Figure_S5.png" width="48%"></p>
+
+**Figure S6.** Individual elastic energy densities relative to the zero-intercept fit.
+<p align="center"><img src="figures/Figure_S6.png" width="100%"></p>
+
+**Figure S7.** Saturation of the capped elastic energy density with cap thickness.
+**Figure S8.** Chemical free-energy difference from DSC.
+<p align="center"><img src="figures/Figure_S7.png" width="48%"> <img src="figures/Figure_S8.png" width="48%"></p>
+
 ## Data format
 
 `data/elastic_energies.txt` lists one static elastic solve per row:
