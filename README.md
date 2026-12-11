@@ -70,11 +70,9 @@ limits. (b) CNT barrier on a linear scale and the kinetic thresholds.
 <p align="center"><img src="figures/Figure_3a.png" width="48%"> <img src="figures/Figure_3b.png" width="48%"></p>
 
 **Figure 4.** Critical clamping strain versus areal stiffness S = E_cap × t_cap for P3HT and CuSCN caps.
-<p align="center"><img src="figures/Figure_4.png" width="70%"></p>
-
 **Figure 5.** Kinetic threshold over the cap modulus–thickness plane, from the saturating fit to
 the 15 model overlayers.
-<p align="center"><img src="figures/Figure_5.png" width="70%"></p>
+<p align="center"><img src="figures/Figure_4.png" width="48%"> <img src="figures/Figure_5.png" width="48%"></p>
 
 ## Data format
 
